@@ -22,8 +22,8 @@ namespace Lab3.Controllers
         // GET: Proveedores
         public async Task<IActionResult> Index()
         {
-            var sourcingDbContext = _context.Proveedores.Include(p => p.CategoriaProveedor);
-            return View(await sourcingDbContext.ToListAsync());
+            var proveedores = _context.Proveedores.Include(p => p.CategoriaProveedor);
+            return View(await proveedores.ToListAsync());
         }
 
         // GET: Proveedores/Details/5
